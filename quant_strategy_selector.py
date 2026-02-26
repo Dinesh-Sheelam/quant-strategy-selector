@@ -1,4 +1,3 @@
-# quant_strategy_selector.py
 # STREAMLIT APP: Quant Strategy Selector 🚀
 import streamlit as st
 import yfinance as yf
