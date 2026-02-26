@@ -4,4 +4,4 @@ numpy
 matplotlib
 scipy
 yfinance
-#use if needed
+#use if needed yes it is
